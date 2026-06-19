@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  overflow-x: hidden;
+
+   background: linear-gradient(to bottom, #1c060e 30%, #5C1A1A 60%);
+   
+  color: ivory;
+
+  font-family: "Cormorant Garamond", serif;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 50px;
+  letter-spacing: 5px;
+}
