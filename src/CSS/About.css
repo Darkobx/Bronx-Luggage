@@ -150,3 +150,11 @@
     font-size: 2.8rem;
   }
 }
+/* Responsive refinements */
+.about-page{width:100%;overflow:hidden}.about-hero{position:relative;min-height:clamp(300px,48vw,620px);overflow:hidden}
+.about-hero .hero-image{display:block;width:100%;height:clamp(300px,48vw,620px);object-fit:cover}
+.about-hero .hero-overlay-light{position:absolute;inset:0;display:grid;place-items:center;padding:24px;background:linear-gradient(90deg,rgba(255,248,231,.08),rgba(255,248,231,.45))}
+.about-hero .hero-content h1{margin:0 0 10px;font-size:clamp(2rem,5vw,4rem)}.about-hero .hero-subtitle{font-size:clamp(1rem,2vw,1.35rem)}
+.about-text p{margin:0 0 18px}.feature-box h3{margin:0 0 16px;color:#f5e8c7;font-size:1.35rem}.feature-box p,.feature-box li{line-height:1.75}.feature-box ul{padding-left:22px;margin:14px 0}
+@media(max-width:700px){.about-us-section,.features-section,.team-section{padding:56px 6%}.about-container{gap:30px}.about-text h2{font-size:2rem;margin-bottom:20px}.founder-image{flex:0 1 auto;width:min(100%,380px)}.feature-box{padding:28px 22px}.team-heading{font-size:2rem;margin-bottom:32px}.team-grid{grid-template-columns:1fr}.final-bar{height:80px}}
+@media(max-width:420px){.about-hero .hero-content h1{font-size:1.8rem}.about-hero .hero-subtitle{font-size:.95rem}}
